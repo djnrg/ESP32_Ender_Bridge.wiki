@@ -20,7 +20,7 @@
 
 ### Objawy: `Timeout` lub powolne łączenie z `http://ender3v2.local`
 - **macOS 15+ (Sequoia) — Sieć lokalna:** Przejdź do *Ustawienia systemowe → Prywatność i ochrona → Sieć lokalna* i upewnij się, że aplikacja **OrcaSlicer** ma włączony przełącznik dostępu.
-- **Fallback IP:** W pasku połączenia pluginu **MRiscoC Panel** rozwiń **Opcje** i wpisz stały adres IP mostka jako `Fallback HTTP` (np. `http://192.168.0.205`).
+- **Fallback IP:** W pasku połączenia pluginu **MRiscoC Panel** rozwiń **Opcje** i wpisz stały adres IP mostka jako `Fallback HTTP` (np. `http://192.168.0.112`).
 - **Plugin nie pojawia się w OrcaSlicer:** Upewnij się, że w folderze `~/Library/Application Support/OrcaSlicer/orca_plugins/mrisoc_ender_bridge/` znajduje się **dokładnie jeden** plik `.py` (`mrisoc_ender_bridge.py`).
 
 ---

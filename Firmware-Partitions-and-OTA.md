@@ -88,7 +88,7 @@ pio run -e esp32s3_n16r8_ota -t upload
 If mDNS `ender3v2.local` is unavailable, override with the bridge's IP address:
 
 ```bash
-pio run -e esp32s3_n16r8_ota -t upload --upload-port 192.168.0.205
+pio run -e esp32s3_n16r8_ota -t upload --upload-port 192.168.0.112
 ```
 
 ### Option B — `HTTP OTA` from Browser or `curl`

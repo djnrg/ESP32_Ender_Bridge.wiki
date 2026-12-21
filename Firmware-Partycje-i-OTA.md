@@ -88,7 +88,7 @@ pio run -e esp32s3_n16r8_ota -t upload
 Jeśli mDNS `ender3v2.local` jest niedostępny w sieci, nadpisz port docelowy adresem IP:
 
 ```bash
-pio run -e esp32s3_n16r8_ota -t upload --upload-port 192.168.0.205
+pio run -e esp32s3_n16r8_ota -t upload --upload-port 192.168.0.112
 ```
 
 ### Metoda B — `HTTP OTA` z przeglądarki lub `curl`

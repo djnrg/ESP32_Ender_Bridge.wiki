@@ -20,7 +20,7 @@
 
 ### Symptom: Timeouts or slow connections to `http://ender3v2.local`
 - **macOS 15+ (Sequoia) Local Network permission:** Open *System Settings → Privacy & Security → Local Network* and enable **OrcaSlicer**.
-- **Fallback IP:** In `MRiscoC Panel`, expand **Options** in the top bar and enter the bridge's static IP under `Fallback HTTP` (e.g. `http://192.168.0.205`).
+- **Fallback IP:** In `MRiscoC Panel`, expand **Options** in the top bar and enter the bridge's static IP under `Fallback HTTP` (e.g. `http://192.168.0.112`).
 - **Plugin does not load in OrcaSlicer:** Confirm `~/Library/Application Support/OrcaSlicer/orca_plugins/mrisoc_ender_bridge/` contains **exactly one** `.py` file (`mrisoc_ender_bridge.py`).
 
 ---

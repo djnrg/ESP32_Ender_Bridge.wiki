@@ -24,7 +24,7 @@ cp orca_plugin/mrisoc_ender_bridge/mrisoc_ender_bridge.py \
 2. Wskaż plik `orca_plugin/mrisoc_ender_bridge/mrisoc_ender_bridge.py`.
 
 ### Pierwsze uruchomienie, uprawnienia i język
-- **Monit OrcaSlicer:** Jednorazowo zaakceptuj uprawnienia sieciowe (`http://ender3v2.local`, `http://192.168.0.205`) oraz `threading=True`.
+- **Monit OrcaSlicer:** Jednorazowo zaakceptuj uprawnienia sieciowe (`http://ender3v2.local`, `http://192.168.0.112`) oraz `threading=True`.
 - **macOS 15+ (Sequoia):** W *Ustawienia systemowe → Prywatność i ochrona → Sieć lokalna* włącz dostęp dla **OrcaSlicer**.
 - **Szybkie `.local`:** Plugin wymusza zapytania `IPv4 (AF_INET)`, eliminując ~5-sekundowe zacięcia mDNS `AAAA`.
 - **Przełącznik języka (`PL` / `EN`):** W prawym górnym rogu nagłówka znajdują się przyciski **`PL` / `EN`**, natychmiast tłumaczące wszystkie 8 zakładek, wykresy, modale i komunikaty backendu (wybór jest zapisywany w konfiguracji).
@@ -41,7 +41,7 @@ W **OrcaSlicer → Ustawienia drukarki → Informacje podstawowe** ustaw:
 
 ## 3. Przegląd wszystkich 8 zakładek `MRiscoC Panel`
 
-Nad zakładkami znajduje się stały **pasek połączenia i telemetrii**: status mostka, USB, karty SD, temperatury `T` / `B`, tryb `BFT M28 B1` / `ASCII`, RSSI Wi-Fi, wolny PSRAM/LittleFS, liczniki `Resend` i `USB Drop/Err`, rozwijane **Opcje** (`Fallback HTTP`, interwał `1..10 s`) oraz szybkie przyciski **`Odśwież`**, **`G28`**, **`M84`**, **`C108`** i **`Stop Grzania`**.
+Nad zakładkami znajduje się stały **pasek połączenia i telemetrii**: status mostka, USB, karty SD, temperatury `T` / `B`, tryb `BFT M28 B1` / `ASCII`, RSSI Wi-Fi, wolny PSRAM/LittleFS, liczniki `Resend` i `USB Drop/Err`, presety hosta (`ender3v2.local` oraz dynamiczny przycisk IP zsynchronizowany z polem `Fallback HTTP` w **Opcjach**), rozwijane **Opcje** (`Fallback HTTP`, interwał `1..10 s`) oraz szybkie przyciski **`Odśwież`**, **`G28`**, **`M84`**, **`C108`** i **`Stop Grzania`**.
 
 ### Zakładka 1: Sterowanie i Wykres
 ![Zakładka 1 — Sterowanie i Wykres](https://raw.githubusercontent.com/djnrg/ESP32_Ender_Bridge/main/docs/images/plugin_tab1_main.png)
